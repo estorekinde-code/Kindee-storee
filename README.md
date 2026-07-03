@@ -1,2 +1,3 @@
 # Kindee-storee
-Discover authentic Ayurvedic remedies, natural health tips, and herbal solutions for a healthier lifestyle. Learn how Ayurveda supports overall wellness naturally.
+Ayurveda is not simply about herbs or remedies. It is a comprehensive wellness system that combines nutrition, physical activity, stress management, sleep hygiene, and natural ingredients to promote balance throughout the body. This holistic philosophy has helped Ayurveda remain relevant for thousands of years.
+
